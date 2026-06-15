@@ -220,3 +220,9 @@ If you have an idea, project, or opportunity you'd like to discuss, feel free to
 ---
 
 ### "Building technology solutions that create real impact."
+
+## 📈 GitHub Stats
+
+![Charles's GitHub Stats](https://github-readme-stats.vercel.app/api?username=leicad\&show_icons=true\&theme=github_dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=leicad\&layout=compact\&theme=github_dark)
